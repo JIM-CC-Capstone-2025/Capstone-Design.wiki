@@ -4,7 +4,7 @@ This is the wiki for our capstone design (CCC-410ITS) class and will contain our
 
 # Capstone Topic Ideas
 
-[Topic #1: ]()
+[Topic #1: ]()  
 [Topic #2: ]()
 
 
