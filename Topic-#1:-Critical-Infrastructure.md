@@ -1,7 +1,7 @@
 # Problem Statement
 
 
-# Proposed Solujtion
+# Proposed Solution
 
 
 # Scope
