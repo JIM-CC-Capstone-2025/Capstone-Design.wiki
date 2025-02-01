@@ -16,13 +16,13 @@ To address these challenges, this project will develop a honeypot infrastructure
 # References
 
 Bradley, Tony. “Improving Cybersecurity With AWS's Threat Intelligence Honeypot System.” Forbes, 3 October 2023, 
-> https://www.forbes.com/sites/tonybradley/2023/10/03/improving-cybersecurity-with-awss-threat-intelligence-honeypot-system/. Accessed 1 February 2025.
+https://www.forbes.com/sites/tonybradley/2023/10/03/improving-cybersecurity-with-awss-threat-intelligence-honeypot-system/. Accessed 1 February 2025.
 Centre for Cybersecurity. “The cyber threat against the telecom sector.” Centre for Cybersecurity, June 2022, 
-> https://www.cfcs.dk/globalassets/cfcs/dokumenter/trusselsvurderinger/en/archived/cfcs-the-cyber-threat-against-the-telecom-sector.pdf. Accessed 1 
-> February 2025.
+https://www.cfcs.dk/globalassets/cfcs/dokumenter/trusselsvurderinger/en/archived/cfcs-the-cyber-threat-against-the-telecom-sector.pdf. Accessed 1 
+February 2025.
 Deloitte. “Global Cyber Executive Briefing.” Deloitte, https://www.deloitte.com/za/en/services/risk-advisory/research/Telecommunications.html. Accessed 
-> 1 February 2025.
+1 February 2025.
 Kapko, Matt. “Feds raise alarm on China-linked infiltration of telecom networks.” Cybersecurity Dive, 4 December 2024, 
-> https://www.cybersecuritydive.com/news/china-linked-attacks-infiltrate-networks/734576/. Accessed 1 February 2025.
+https://www.cybersecuritydive.com/news/china-linked-attacks-infiltrate-networks/734576/. Accessed 1 February 2025.
 Lyons, Jessica. “China's Volt Typhoon breached Singtel, reports say.” The Register, 6 November 2024, 
-> https://www.theregister.com/2024/11/06/chinas_volt_typhoon_breached_singtel/. Accessed 1 February 2025.
+https://www.theregister.com/2024/11/06/chinas_volt_typhoon_breached_singtel/. Accessed 1 February 2025.
