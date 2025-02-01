@@ -3,10 +3,15 @@
 Cyber threats have been on a significant increase in recent years (some statistic with citation). With the rise of these attacks, there is significant risks to network security, data integrity, and service availability. These attacks don’t just pose threats to individual companies or objects, but they also bring concerns to national security as well. (Some citation about the rise of attacks to national security). State-sponsored and terrorist cyber attacks often target telecommunication systems for a variety of reasons. Terrorist hackers looking to extort these companies might target telecommunication companies as they provide services that handle sensitive information and depend on high-up times. This means these companies are more likely to pay the ransom than some other organizations in the case of a ransom attack. State-sponsored attacks might target telecommunication companies for their strategic value in national infrastructure. These companies facilitate communication for governments, military operations, and critical industries, making them prime targets for cyber espionage, intelligence gathering, and even disruption of essential services (some citation about state-sponsored attacks on telecom infrastructure). Traditional security measures focus primarily on prevention and detection. This often leads to a lack of real-time intelligence on evolving threats.
 
 # Proposed Solution
-
+To address these challenges, this project will develop a honeypot infrastructure designed to mimic a real telecommunications company, allowing us to collect intelligence on cyber threats in a controlled environment. The honeypot will be set up on a publicly accessible IP, likely hosted on AWS, and will include fake external and internal data such as connection records, service logs, financial data, and client information. A fake telecom website will also be created to add authenticity.
 
 # Scope
-
+* Deploy a honeypot on a publicly accessible IP, likely hosted on AWS.
+* Simulate a telecommunications infrastructure, with various components.
+* Generate realistic external data such as connection logs, client interactions, and IP activity.
+* Create fake internal datasets, including service logs, financial records, and user information.
+* Develop a fake telecommunications website to enhance authenticity and attract attackers.
+* Monitor and analyze attack patterns, methods, and behavior to improve cybersecurity strategies.
 
 # References
 
