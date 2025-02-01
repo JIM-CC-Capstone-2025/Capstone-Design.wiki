@@ -1,6 +1,6 @@
 # Problem Statement
 
-Cyber threats have been on a significant increase in recent years, with cyberattacks targeting telecommunications infrastructure becoming more frequent and sophisticated (Bradley). With the rise of these attacks, there are significant risks to network security, data integrity, and service availability. These attacks don’t just pose threats to individual companies or systems, but they also bring concerns to national security as well. A report from the Centre for Cybersecurity highlights that telecommunications companies are prime targets for cyber threats, given their critical role in national infrastructure and global connectivity (Centre for Cybersecurity).
+Cyber threats have been on a significant increase in recent years, with cyberattacks targeting telecommunications infrastructure becoming more frequent and sophisticated (Bradley). With the rise of these attacks, there are significant risks to network security, data integrity, and service availability. These attacks don’t just pose threats to individual companies or systems, but they also bring concerns to national security as well. A report from the Centre for Cybersecurity highlights that telecommunications companies are prime targets for cyber threats, given their critical role in national infrastructure and global connectivity (Center for Cybersecurity).
 
 State-sponsored and terrorist cyberattacks often target telecommunication systems for a variety of reasons. Terrorist hackers looking to extort these companies may target them because they provide services that handle sensitive information and depend on high uptime. This means these companies are more likely to pay a ransom in the event of a ransomware attack. State-sponsored attacks, on the other hand, might target telecommunications companies for their strategic value in national infrastructure. These companies facilitate communication for governments, military operations, and critical industries, making them prime targets for cyber espionage, intelligence gathering, and even disruption of essential services (Kapko). Recent reports indicate that China-linked cyber actors have infiltrated major telecom networks to conduct long-term surveillance and intelligence operations (Lyons).
 
@@ -22,7 +22,7 @@ To address these challenges, this project will develop a honeypot infrastructure
 Bradley, Tony. “Improving Cybersecurity With AWS's Threat Intelligence Honeypot System.” Forbes, 3 October 2023, 
 https://www.forbes.com/sites/tonybradley/2023/10/03/improving-cybersecurity-with-awss-threat-intelligence-honeypot-system/. Accessed 1 February 2025.
 
-Centre for Cybersecurity. “The cyber threat against the telecom sector.” Centre for Cybersecurity, June 2022, 
+Center for Cybersecurity. “The cyber threat against the telecom sector.” Centre for Cybersecurity, June 2022, 
 https://www.cfcs.dk/globalassets/cfcs/dokumenter/trusselsvurderinger/en/archived/cfcs-the-cyber-threat-against-the-telecom-sector.pdf. Accessed 1 
 February 2025.
 
