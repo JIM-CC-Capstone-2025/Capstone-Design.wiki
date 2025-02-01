@@ -1,1 +1,1 @@
-![JIM](https://www.jeffersontelecom.com/wp-content/uploads/2016/12/DSC_0988-e1618592912365.png)
+![](https://www.jeffersontelecom.com/wp-content/uploads/2016/12/DSC_0988-e1618592912365.png)
