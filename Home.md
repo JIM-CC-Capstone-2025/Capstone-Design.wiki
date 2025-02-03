@@ -13,7 +13,7 @@ This is the wiki for our capstone design (CCC-410ITS) class and will contain our
 
 # Capstone Topic Ideas
 
-[Topic #1: Critical Infrastructure](https://github.com/JIM-CC-Capstone-2025/Capstone-Design/wiki/Topic-%231:-Critical-Infrastructure)  
-[Topic #2: ???](https://github.com/JIM-CC-Capstone-2025/Capstone-Design/wiki/Topic-%232:-%3F%3F%3F)
+[Topic #1: Critical Infrastructure vs Nation States](https://github.com/JIM-CC-Capstone-2025/Capstone-Design/wiki/Topic-%231:-Critical-Infrastructure-vs-Nation-States)  
+[Topic #2: Critical Infrastructure vs Cybercrime](https://github.com/JIM-CC-Capstone-2025/Capstone-Design/wiki/Topic-%232:-Critical-Infrastructure-vs-Cybercrime)
 
 
