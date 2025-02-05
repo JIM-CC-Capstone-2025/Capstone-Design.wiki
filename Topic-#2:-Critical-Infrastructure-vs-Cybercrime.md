@@ -9,15 +9,15 @@ Whether the attacker's intentions are financial, or to cause damage and destruct
 # Proposed Solution
 To combat these challenges, this project will develop a honeypot infrastructure that mimics a real telecommunications company, allowing us to gather intelligence on cyber threats in a controlled environment. The honeypot will be set up on a publicly accessible IP, likely hosted on AWS, and designed to simulate real-world telecommunications infrastructure. It will contain fabricated but realistic external and internal data, including connection records, service logs, financial transactions, and customer information. To enhance authenticity, a fake telecommunications website will also be created.
 
-This project will emphasize collecting intelligence on both financially motivated cybercriminals and actors deploying supply-chain attacks. By analyzing the methods and tactics used by attackers, we can gain valuable insights to improve cybersecurity defenses for real-world telecom networks.
+This project will emphasize collecting intelligence on both financially motivated cybercriminals and actors deploying supply-chain attacks. By analyzing the methods and tactics used by attackers, we can gain insight to help improve cybersecurity defenses for real-world telecom networks.
 
 # Scope
 * Deploy a honeypot on a publicly accessible IP, likely hosted on AWS.
-* Simulate a telecommunications infrastructure, with various components.
+* Simulate a telecommunications infrastructure with multiple network components to attract diverse attack methods.
 * Generate realistic external data such as connection logs, client interactions, and IP activity.
-* Create fake internal datasets, including service logs, financial records, and user information.
-* Develop a fake telecommunications website to enhance authenticity and attract attackers.
-* Monitor and analyze attack patterns, methods, and behavior to improve cybersecurity strategies.
+* Create fabricated internal datasets, including service logs, financial transaction records, and user credentials.
+* Develop a fake telecommunications website to add authenticity and increase engagement from attackers.
+* Implement monitoring and logging tools to track attack patterns, behavior, and methodologies.
 
 # References
 Allan, Katy. “The Growing Concerns in Telecommunication Cybersecurity.” Cyber Magazine, Bizclik Media Ltd, 30 Oct. 2023, www.cybermagazine.com/articles/the-growing-concerns-in-telecommunication-cybersecurity.
