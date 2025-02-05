@@ -9,6 +9,8 @@ Traditional security measures focus primarily on prevention and detection, which
 # Proposed Solution
 To address these challenges, this project will develop a honeypot infrastructure designed to mimic a real telecommunications company, allowing us to collect intelligence on cyber threats in a controlled environment. The honeypot will be set up on a publicly accessible IP, likely hosted on AWS, and will include fake external and internal data such as connection records, service logs, financial data, and client information. A fake telecom website will also be created to add authenticity.
 
+This project will focus on tracking nation-state tactics. Additionally, we will implement analysis tools to study how attackers attempt to establish persistence, move laterally, and exfiltrate data.
+
 # Scope
 * Deploy a honeypot on a publicly accessible IP, likely hosted on AWS.
 * Simulate a telecommunications infrastructure, with various components.
