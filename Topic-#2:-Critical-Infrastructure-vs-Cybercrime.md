@@ -20,8 +20,8 @@ This project will emphasize collecting intelligence on both financially motivate
 * Monitor and analyze attack patterns, methods, and behavior to improve cybersecurity strategies.
 
 # References
-Allan, Katy. “The Growing Concerns in Telecommunication Cybersecurity.” Cyber Magazine, Bizclik Media Ltd, 30 Oct. 2023, cybermagazine.com/articles/the-growing-concerns-in-telecommunication-cybersecurity. 
+Allan, Katy. “The Growing Concerns in Telecommunication Cybersecurity.” Cyber Magazine, Bizclik Media Ltd, 30 Oct. 2023, [cybermagazine.com/articles/the-growing-concerns-in-telecommunication-cybersecurity](cybermagazine.com/articles/the-growing-concerns-in-telecommunication-cybersecurity). 
 
-Jai Vijayan, Contributing Writer. Cybercriminals Target Telecom Provider Networks, Dark Reading, 8 Dec. 2023, www.darkreading.com/threat-intelligence/cybercriminals-target-telecom-provider-networks. 
+Jai Vijayan, Contributing Writer. Cybercriminals Target Telecom Provider Networks, Dark Reading, 8 Dec. 2023, [www.darkreading.com/threat-intelligence/cybercriminals-target-telecom-provider-networks](www.darkreading.com/threat-intelligence/cybercriminals-target-telecom-provider-networks). 
 
-“Major Cyber Attacks Targeting the Telecommunication Industry (2023 - 2024).” SOCRadar® Cyber Intelligence Inc., SOCRadar®, 13 Dec. 2024, socradar.io/cyber-attacks-telecommunication-industry-2023-2024/. 
+“Major Cyber Attacks Targeting the Telecommunication Industry (2023 - 2024).” SOCRadar® Cyber Intelligence Inc., SOCRadar®, 13 Dec. 2024, [socradar.io/cyber-attacks-telecommunication-industry-2023-2024/](socradar.io/cyber-attacks-telecommunication-industry-2023-2024/). 
