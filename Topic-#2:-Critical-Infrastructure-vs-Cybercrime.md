@@ -13,7 +13,7 @@ This project will emphasize collecting intelligence on both financially motivate
 
 # Scope
 * Deploy a honeypot on a publicly accessible IP, likely hosted on AWS.
-* Simulate a telecommunications infrastructure with multiple network components to attract diverse attack methods.
+* Simulate a telecommunications infrastructure with multiple network components to attract various attack methods.
 * Generate realistic external data such as connection logs, client interactions, and IP activity.
 * Create fabricated internal datasets, including service logs, financial transaction records, and user credentials.
 * Develop a fake telecommunications website to add authenticity and increase engagement from attackers.
