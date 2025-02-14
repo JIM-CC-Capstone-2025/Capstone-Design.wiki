@@ -6,6 +6,8 @@
 
 ## Works Cited
 
+“Analyzing the Value of Honeypots in Cybersecurity.” Canary Trap, Canary Trap, 29 Sept. 2023, www.canarytrap.com/blog/honeypots/. 
+
 Amir Javadpour, Forough Ja'fari, Tarik Taleb, Mohammad Shojafar, Chafika Benzaïd, A comprehensive survey on cyber deception techniques to improve honeypot performance, Computers & Security, Volume 140, 2024, 103792, ISSN 0167-4048, https://doi.org/10.1016/j.cose.2024.103792.
 
 Center for Strategic and International Studies. “Significant Cyber Incidents | Strategic Technologies Program.” CSIS, https://www.csis.org/programs/strategic-technologies-program/significant-cyber-incidents. Accessed 13 February 2025.
