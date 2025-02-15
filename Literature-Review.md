@@ -23,8 +23,6 @@ Cybersecurity & Infrastructure Security Agency. “Russia State-Sponsored Cyber 
 
 Grimminck. “Running a fake power plant on the internet for a month.” Medium, 15 January 2021, https://grimminck.medium.com/running-a-fake-power-plant-on-the-internet-for-a-month-4a624f685aaa. Accessed 13 February 2025.
 
-Kelly, Christopher et al. “A Comparative Analysis of Honeypots on Different Cloud Platforms.” Sensors (Basel, Switzerland) vol. 21,7 2433. 1 Apr. 2021, doi:10.3390/s21072433
-
 Nichols, Michelle. “Exclusive: UN experts investigate 58 cyberattacks worth $3 bln by North Korea.” Reuters, 8 February 2024, https://www.reuters.com/technology/cybersecurity/un-experts-investigate-58-cyberattacks-worth-3-bln-by-north-korea-2024-02-08/. Accessed 13 February 2025.
 
 Ribeiro, Anna. “Global alarm intensifies as state-sponsored cyberattacks raise risks to critical infrastructure, national security.” Industrial Cyber, 12 May 2024, https://industrialcyber.co/features/global-alarm-intensifies-as-state-sponsored-cyberattacks-raise-risks-to-critical-infrastructure-national-security/. Accessed 13 February 2025.
