@@ -33,5 +33,3 @@ Riley, Duncan. “Report finds excessive honeypots are spoiling cybersecurity da
 Wallace, David A. and McCarthy, Amy and Visger, Mark, The Use of Weaponized 'Honeypots' under the Customary International Law of State Responsibility (June 1, 2018). The Cyber Defense Review, Summer 2018, pp. 33 - 42., Available at SSRN: https://ssrn.com/abstract=4237801
 
 Yao, Xu, et al. “Industrial Control Honeypot Based on Power Plant Control System.” Springer Nature Link, 18 February 2022, https://link.springer.com/chapter/10.1007/978-3-030-96140-4_6. Accessed 13 February 2025.
-
-Javadpour, Amir, et al. “A Comprehensive Survey on Cyber Deception Techniques to Improve Honeypot Performance.” Computers & Security, vol. 140, Mar. 2024, p. 103792, https://doi.org/10.1016/j.cose.2024.103792. Accessed 15 Feb. 2025.
