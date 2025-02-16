@@ -35,5 +35,3 @@ Ribeiro, Anna. “Global alarm intensifies as state-sponsored cyberattacks raise
 Riley, Duncan. “Report finds excessive honeypots are spoiling cybersecurity data accuracy.” Silicone Angle, 02 February 2024, https://siliconangle.com/2024/02/02/report-finds-excessive-honeypots-spoiling-cybersecurity-data-accuracy/. Accessed 13 February 2025.
 
 Wallace, David A. and McCarthy, Amy and Visger, Mark, The Use of Weaponized 'Honeypots' under the Customary International Law of State Responsibility (June 1, 2018). The Cyber Defense Review, Summer 2018, pp. 33 - 42., Available at SSRN: https://ssrn.com/abstract=4237801
-
-Yao, Xu, et al. “Industrial Control Honeypot Based on Power Plant Control System.” Springer Nature Link, 18 February 2022, https://link.springer.com/chapter/10.1007/978-3-030-96140-4_6. Accessed 13 February 2025.
