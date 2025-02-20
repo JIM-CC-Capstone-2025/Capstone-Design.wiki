@@ -1,7 +1,7 @@
 ## Overview
 Our project aims to use a controlled honeypot design to investigate various patterns and information about attackers, as well as to validate the efficacy of a telecommunications honeypot infrastructure deployed in AWS. Initially, a baseline environment is established that mimics key components of a real telecom network.
 
-#### Requirements Gathering & Planning
+#### Phase 01: Requirements Gathering & Planning
 This part of the project involves the planning, research, and outlining that will set us up for our project moving forward. This involves looking into various tools, coming up with a preliminary design of our architecture, and finding the resources needed to host our honeypot.
 
 * Define Objectives
@@ -11,29 +11,37 @@ This part of the project involves the planning, research, and outlining that wil
     * Determine what various software we might use (e.g., Honeyd for network simulation, Cowrie for SSH honeypot).
     * Decide on additional tools for generating fake data (custom Python/Bash/PowerShell scripts) and for monitoring (AWS CloudWatch?, ELK stack?).
 
-#### Architectural Design
+#### Phase 02: Architectural Design
 * Network Layout
 * Instance Planning
-#### AWS Infrastructure Setup
+
+#### Phase 03: AWS Infrastructure Setup
 * Configure Security Groups
 * Provision EC2 Instances
 * Create the VPC and Subnets
-#### Deployment of Simulated Telecommunications Components
+
+#### Phase 04: Deployment of Simulated Telecommunications Components
 * Web Server Deployment
 * Honeypot Software Deployment
-#### Data Generation and Integration
+
+#### Phase 05: Data Generation and Integration
 * Data Simulation
-#### Honeypot Configuration and Hardening
+
+#### Phase 06: Honeypot Configuration and Hardening
 * Strengthening the Decoy 
 * Fine Tuning Security Controls
-#### Monitoring and Logging
+
+#### Phase 07: Monitoring and Logging
 * Log Collection
 * Setting up Alerts 
-#### Testing and Tuning
+
+#### Phase 08: Testing and Tuning
 * Attack Testing
 * Adjustments
-#### Data Analysis 
+
+#### Phase 9: Data Analysis 
 * Data Analysis
-#### Documentation and Reporting
+
+#### Phase 10: Documentation and Reporting
 * Maintain Documentation
 * Final Report/Reflection
