@@ -12,8 +12,13 @@ This part of the project involves the planning, research, and outlining that wil
     * Decide on additional tools for generating fake data (custom Python/Bash/PowerShell scripts) and for monitoring (AWS CloudWatch?, ELK stack?).
 
 #### Phase 02: Architectural Design
+In this phase, we take some of our preliminary research and planning and begin to formulate a better model of what our network will look like.
 * Network Layout
+    * Planning and designing our AWS network
+    * Creating a high-level network diagram
 * Instance Planning
+    * Choosing appropriate instance types and resources
+    * Planning various role separation and honeypot vulnerabilities
 
 #### Phase 03: AWS Infrastructure Setup
 * Configure Security Groups
