@@ -1,6 +1,8 @@
 ## Overview
 
 #### Requirements Gathering & Planning
+This part of the project involves the planning, research, and outlining that will set us up for our project moving forward. This involves looking into various tools, coming up with a preliminary design of our architecture, and finding the resources needed to host our honeypot.
+
 * Define Objectives
 * Identify Tools, Services, & Technologies
 #### Architectural Design
