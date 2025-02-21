@@ -14,25 +14,42 @@ This part of the project involves the planning, research, and outlining that wil
 #### Phase 02: Architectural Design
 In this phase, we take some of our preliminary research and planning and begin to formulate a better model of what our network will look like.
 * Network Layout
-    * Planning and designing our AWS network
-    * Creating a high-level network diagram
+    * Planning and designing our AWS network.
+    * Creating a high-level network diagram.
 * Instance Planning
-    * Choosing appropriate instance types and resources
-    * Planning various role separation and honeypot vulnerabilities
+    * Choosing appropriate instance types and resources.
+    * Planning various role separation and honeypot vulnerabilities.
 
 #### Phase 03: AWS Infrastructure Setup
+Here is when we set up our AWS infrastructure, taking our previously created netplan, and deploying the various instances and services necessary to host our environment. This part also involves the creation of proper security groups, and configuration of various network components as well as an Amazon Virtual Private Cloud to mimic a more typical network setup. 
+
 * Configure Security Groups
+    * Allow inbound traffic on HTTP/HTTPS (ports 80/443) for the web server.
+    * Open additional ports for simulated services.
 * Provision EC2 Instances
+    * Launch various EC2 instances for each component (web server, honeypot, etc.)
 * Create the VPC and Subnets
+    * Set up a VPC with relevant subnets and internet gateway.
 
 #### Phase 04: Deployment of Simulated Telecommunications Components
+With our underlying components set up, we were then able to move on to the deployment and configuration of our honeypot components.
+
 * Web Server Deployment
+    * Install & configure Apache/Nginx/some other web server.
+    * Developing a telecom webpage.
+* Other telecommunication components
+    * Set up other components to mimic a telecommunications company and create a more believable honeypot.
 * Honeypot Software Deployment
+    * Installing and configuring Cowrie/Honeyd/other honeypot services on an EC2 instance.
 
 #### Phase 05: Data Generation and Integration
-* Data Simulation
+In this phase, we moved on to generating and creating fake data to integrate within our environment.  
 
-#### Phase 06: Honeypot Configuration and Hardening
+* Data Simulation
+    * Develop scripts for generating or manually creating fake data, such as logs, client interactions, financial records, and IP activity. 
+    * Scheduling regular tasks/events to simulate regular activity
+
+#### Phase 06: Honeypot Configuration and Hardening.
 * Strengthening the Decoy 
 * Fine Tuning Security Controls
 
