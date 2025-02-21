@@ -61,7 +61,7 @@ In this phase, we moved on to generating and creating fake data to integrate wit
 * Attack Testing
 * Adjustments
 
-#### Phase 9: Data Analysis 
+#### Phase 09: Data Analysis 
 * Data Analysis
 
 #### Phase 10: Documentation and Reporting
