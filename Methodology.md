@@ -50,8 +50,13 @@ In this phase, we moved on to generating and creating fake data to integrate wit
     * Scheduling regular tasks/events to simulate regular activity
 
 #### Phase 06: Honeypot Configuration and Hardening.
+This section includes the fine-tuning of our environment to not only strengthen our honeypot but also to fine-tune our potential areas of attack. 
+
 * Strengthening the Decoy 
+    * Fine-tune service banners, error messages, fake data, and directory structures to appear authentic
+    * Adjusting honeypot as necessary.
 * Fine Tuning Security Controls
+    * Adjusting firewall rules, ACLs, and other permissions
 
 #### Phase 07: Monitoring and Logging
 * Log Collection
