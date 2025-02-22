@@ -68,6 +68,8 @@ This section includes the fine-tuning of our environment to not only strengthen 
 
 #### Phase 09: Data Analysis 
 * Data Analysis
+    * Analyze information such as, how the attacker got in, where they targeted, what data was compromised
+    * Examine the source of the attack, such as where the attacker came from, what was their purpose, did they use any exploits specific to certain groups
 
 #### Phase 10: Documentation and Reporting
 * Maintain Documentation
