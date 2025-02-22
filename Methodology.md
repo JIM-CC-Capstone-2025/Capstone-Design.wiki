@@ -67,8 +67,9 @@ In this phase we will focus on setting up alerts for certain events, as well as 
 #### Phase 08: Testing and Tuning
 This is where we simulate attacks on our system and determine if things like our alerts and log collections are happening, and if not, adjust accordingly.
 * Attack Testing
+    * Simulate attacks, either through us or someone else, to test our defenses and verify our system is working
 * Adjustments
-
+    * Adjust our system, whether it be something isn't working correctly, or we forgot to fix an exploit
 #### Phase 09: Data Analysis 
 This is where the bread and butter of our research will happen. We will use what is collected through logs and other software and examine how our system was breached(or attacked) what data was stolen, and how did our system fail.
 * Data Analysis
