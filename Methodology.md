@@ -59,14 +59,18 @@ This section includes the fine-tuning of our environment to not only strengthen 
     * Adjusting firewall rules, ACLs, and other permissions
 
 #### Phase 07: Monitoring and Logging
+In this phase we will focus on setting up alerts for certain events, as well as set up and configure out log collection software.
 * Log Collection
+     * Here is where we set up our log collection software, such as Amazon Cloudwatch to collect logs from our systems within our honeypot
 * Setting up Alerts 
-
+     * Setting up an AWS alert system like, Amazon SNS, Amazon SQS, or Lambda to send alerts when certain events happen
 #### Phase 08: Testing and Tuning
+This is where we simulate attacks on our system and determine if things like our alerts and log collections are happening, and if not, adjust accordingly.
 * Attack Testing
 * Adjustments
 
 #### Phase 09: Data Analysis 
+This is where the bread and butter of our research will happen. We will use what is collected through logs and other software and examine how our system was breached(or attacked) what data was stolen, and how did our system fail.
 * Data Analysis
     * Analyze information such as, how the attacker got in, where they targeted, what data was compromised
     * Examine the source of the attack, such as where the attacker came from, what was their purpose, did they use any exploits specific to certain groups
