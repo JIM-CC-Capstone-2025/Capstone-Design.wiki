@@ -25,9 +25,11 @@ Here is when we set up our AWS infrastructure, taking our previously created net
 
 * Configure Security Groups
     * Allow inbound traffic on HTTP/HTTPS (ports 80/443) for the web server.
+    * Allow inbound traffic on SSH/Telnet (ports 22/23) for SSH and Telnet honeypots.
+    * Configure rules for internal services (database, logging, simulated SOC).
     * Open additional ports for simulated services.
 * Provision EC2 Instances
-    * Launch various EC2 instances for each component (web server, honeypot, etc.)
+    * Launch various EC2 instances for each component (web server, databases, honeypot, etc.)
 * Create the VPC and Subnets
     * Set up a VPC with relevant subnets and internet gateway.
 
@@ -41,10 +43,14 @@ With our underlying components set up, we were then able to move on to the deplo
     * Set up other components to mimic a telecommunications company and create a more believable honeypot.
 * Honeypot Software Deployment
     * Installing and configuring Cowrie/Honeyd/other honeypot services on an EC2 instance.
+    * Ensure proper functionality of systems.
 
 #### Phase 05: Data Generation and Integration
 In this phase, we moved on to generating and creating fake data to integrate within our environment.  
 
+* Configure EC2 instances
+    * Create EC2 instances that appear to be external connections
+    * Fake data will be generated here
 * Data Simulation
     * Develop scripts for generating or manually creating fake data, such as logs, client interactions, financial records, and IP activity. 
     * Scheduling regular tasks/events to simulate regular activity
@@ -64,17 +70,20 @@ In this phase we will focus on setting up alerts for certain events, as well as 
      * Here is where we set up our log collection software, such as Amazon Cloudwatch to collect logs from our systems within our honeypot
 * Setting up Alerts 
      * Setting up an AWS alert system like, Amazon SNS, Amazon SQS, or Lambda to send alerts when certain events happen
+
 #### Phase 08: Testing and Tuning
 This is where we simulate attacks on our system and determine if things like our alerts and log collections are happening, and if not, adjust accordingly.
 * Attack Testing
     * Simulate attacks, either through us or someone else, to test our defenses and verify our system is working
 * Adjustments
     * Adjust our system, whether it be something isn't working correctly, or we forgot to fix an exploit
+
 #### Phase 09: Data Analysis 
 This is where the bread and butter of our research will happen. We will use what is collected through logs and other software and examine how our system was breached(or attacked) what data was stolen, and how did our system fail.
 * Data Analysis
     * Analyze information such as, how the attacker got in, where they targeted, what data was compromised
     * Examine the source of the attack, such as where the attacker came from, what was their purpose, did they use any exploits specific to certain groups
+    * Did they leave anything behind, did they take anything, did they encrypt anything, etc
 
 #### Phase 10: Documentation and Reporting
 * Maintain Documentation
