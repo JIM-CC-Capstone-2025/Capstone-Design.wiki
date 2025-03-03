@@ -1,1 +1,12 @@
-This week, we have worked on 
+## Overview
+This week, we focused on completing phases 01 & 02 of our methodology. This involved X and Z.
+
+### Phase 01 - Requirements Gathering & Planning
+In phase one we worked on hammering out some of the remaining research and decision-making that needed to happen, as well as begun work on the actual design of our infrastructure.
+
+#### Defining Objectives:
+
+#### Identifying Tools, Services, & Technologies:
+### Phase 02 - Architectural Design
+
+![image](https://github.com/user-attachments/assets/8634a542-9826-4732-bf96-cebeef0a13d8)
