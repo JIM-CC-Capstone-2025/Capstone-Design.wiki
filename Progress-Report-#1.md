@@ -8,5 +8,6 @@ In phase one we worked on hammering out some of the remaining research and decis
 
 #### Identifying Tools, Services, & Technologies:
 ### Phase 02 - Architectural Design
+In this phase, we began to outline exactly what our infrastructure would look like. 
 
 ![image](https://github.com/user-attachments/assets/8634a542-9826-4732-bf96-cebeef0a13d8)
