@@ -10,7 +10,8 @@ In phase one we worked on hammering out some of the remaining research and decis
 ### Phase 02 - Architectural Design
 In this phase, we began to outline exactly what our infrastructure would look like. 
 
-> Draft one:
+> **Draft one**:
+> 
 > In this draft we have begun to take our basic design choices and illustrate them.
 > 
 > ![image](https://github.com/user-attachments/assets/8634a542-9826-4732-bf96-cebeef0a13d8)
