@@ -6,7 +6,7 @@ In phase one we worked on hammering out some of the remaining research and decis
 
 ### Defining Objectives:
 ### Identifying Tools, Services, & Technologies:
-### Components of a telecommunication company
+### Components of a telecommunication company:
 ### Using honeypot tools versus building our own honeypot:
 Here we did research into building our own honeypot from scratch and making use of a honeypot tool such as Cowrie, below is a chart of the various aspects and pros of cons of these two methods.
 
