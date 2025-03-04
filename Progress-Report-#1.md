@@ -4,9 +4,9 @@ This week, we focused on completing phases 01 & 02 of our methodology. This invo
 ## Phase 01 - Requirements Gathering & Planning
 In phase one we worked on hammering out some of the remaining research and decision-making that needed to happen.
 
-### Defining Objectives:
-
 ### Identifying Tools, Services, & Technologies:
+After learning that we would not have 
+
 
 ### Using honeypot tools versus building our own honeypot:
 Here we did research into building our own honeypot from scratch and making use of a honeypot tool such as Cowrie, below is a chart of the various aspects and pros of cons of these two methods.
