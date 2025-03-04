@@ -5,7 +5,10 @@ This week, we focused on completing phases 01 & 02 of our methodology. This invo
 In phase one we worked on hammering out some of the remaining research and decision-making that needed to happen.
 
 ### Identifying Tools, Services, & Technologies:
-After learning that we would not have 
+After learning that we would not have access to an AWS environment until the summer, we had to find an alternative for developing our environment until then. Here we opted to develop a preliminary environment within our cyber.local vCenter infrastructure. This way we can develop and test our environment as well as put together documentation. These settings and documentation can then be exported to create our AWS environment once we have gained access to it. We put in a request to the Cyber Admin team for the following VMs:
+* 1x Kali box - web server 
+* 1x Vyos box - WAN to LAN firewall
+* 
 
 
 ### Using honeypot tools versus building our own honeypot:
