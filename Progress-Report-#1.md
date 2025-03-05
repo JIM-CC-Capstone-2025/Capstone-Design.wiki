@@ -1,5 +1,5 @@
 ## Overview
-This week, we focused on completing phases 01 & 02 of our methodology. This week we laid the ground work for the vms and services we need to successfully deploy a telecommunication infrastructure within a honeypot. We examined log services, os, honeypot software, 
+This week, we focused on completing phases 01 & 02 of our methodology. This week we laid the ground work for the vms and services we need to successfully deploy a telecommunication infrastructure within a honeypot. We examined things like log services, os, honeypot software, and IDS systems.
 
 ## Phase 01 - Requirements Gathering & Planning
 In phase one we worked on hammering out some of the remaining research and decision-making that needed to happen.
