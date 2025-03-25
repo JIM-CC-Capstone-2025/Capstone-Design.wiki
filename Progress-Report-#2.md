@@ -12,7 +12,13 @@ Instead of using AWS for our testing phase, we have decided to use the cyber.loc
  - Webserver
 
 These are all have the following network configurations:  
-![{BE8D0DC9-1050-4576-91BD-6213D7A6D306}](https://github.com/user-attachments/assets/059e23dd-e023-4694-8f42-bae461d1bf9f)
+| VM Name  | Network       | IP Address                                                     | Services Hosted | GitHub Configuration link |
+|----------|---------------|----------------------------------------------------------------|-----------------|---------------------------|
+| fw-jim   | WAN, DMZ, LAN | WAN: 10.0.17.200<br>LAN: 192.168.1.1/24<br>DMZ: 192.168.2.1/24 |                 |                         1 |
+| db-jim   | LAN           | 192.168.1.2                                                    | MySQL           |                         1 |
+| soc-jim  | LAN           | 192.168.1.3                                                    |                 |                         1 |
+| jump-jim | LAN           | 192.168.1.4                                                    |                 |                         1 |
+| web-jim  | DMZ           | 192.168.2.100                                                  | NGINX           |                         1 |
 
 # Users
 
