@@ -14,11 +14,11 @@ Instead of using AWS for our testing phase, we have decided to use the cyber.loc
 These are all have the following network configurations:  
 | VM Name  | Network       | IP Address                                                     | Services Hosted | GitHub Configuration link |
 |----------|---------------|----------------------------------------------------------------|-----------------|---------------------------|
-| fw-jim   | WAN, DMZ, LAN | WAN: 10.0.17.200<br>LAN: 192.168.1.1/24<br>DMZ: 192.168.2.1/24 |                 |                         1 |
-| db-jim   | LAN           | 192.168.1.2                                                    | MySQL           |                         1 |
-| soc-jim  | LAN           | 192.168.1.3                                                    |                 |                         1 |
-| jump-jim | LAN           | 192.168.1.4                                                    |                 |                         1 |
-| web-jim  | DMZ           | 192.168.2.100                                                  | NGINX           |                         1 |
+| fw-jim   | WAN, DMZ, LAN | WAN: 10.0.17.200<br>LAN: 192.168.1.1/24<br>DMZ: 192.168.2.1/24 |                 |                         [1](https://github.com/JIM-CC-Capstone-2025/Capstone-Design/tree/main/fw-jim) |
+| db-jim   | LAN           | 192.168.1.2                                                    | MySQL           |                         [1](https://github.com/JIM-CC-Capstone-2025/Capstone-Design/tree/main/db-jim) |
+| soc-jim  | LAN           | 192.168.1.3                                                    |                 |                         [1](https://github.com/JIM-CC-Capstone-2025/Capstone-Design/tree/main/soc-jim) |
+| jump-jim | LAN           | 192.168.1.4                                                    |                 |                         [1](https://github.com/JIM-CC-Capstone-2025/Capstone-Design/tree/main/jump01-jim) |
+| web-jim  | DMZ           | 192.168.2.100                                                  | NGINX           |                         [1](https://github.com/JIM-CC-Capstone-2025/Capstone-Design/tree/main/web-jim) |
 
 # Users
 
