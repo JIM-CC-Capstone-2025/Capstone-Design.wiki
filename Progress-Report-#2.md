@@ -1,8 +1,9 @@
-This week we mainly worked on getting some of our initial infrastructure set up within vCenter. This involved the development of Google sheets for tracking our IPs as well as our usernames and passwords, and configuring networking on our various VMs and our firewall. we also begun preliminary work on our ELK stack and our web server.
+# Overview
+This week we mainly worked on getting some of our initial infrastructure set up within vCenter. This involved the development of Google sheets for tracking our IPs as well as our usernames and passwords, and configuring networking on our various VMs and our firewall. We also began preliminary work on our ELK stack and our web server.
 
-# Phase 03: (AWS?) Infrastructure Setup
+# Phase 03: Infrastructure Setup
 
-Instead of using AWS for our testing phase, we have decided to use the cyber.local vcenter instance. This removes the requirement of setting up security groups and provisioning EC2 instances for now. Instead, we have created the following VMs in vcenter:
+Instead of using AWS for our testing phase, we have decided to use the cyber.local vCenter instance. This removes the requirement of setting up security groups and provisioning EC2 instances for now. Instead, we have created the following VMs in vCenter:
 
  - Firewall (Vyos)
  - Database
@@ -15,7 +16,7 @@ These are all have the following network configurations:
 
 # Users
 
-All vms have the default password changed, and each of the group members have their own administrative user, with their own individual password. 
+All VMS have had the default password changed, and each group member has an administrative user with an individual password. All of this information has been documented within a Google Sheet as well. 
 
 # ELK Stack
 
@@ -26,5 +27,3 @@ All vms have the default password changed, and each of the group members have th
 - Created containers for Elasticsearch, however Elasticsearch will not run
 - Currently searching for answers for fixing, "Elasticsearch died while starting up, with exit code 78"
 - Only option currently exploring is something to do with lack of memory on vm for Elasticsearch to use
-
-# Phase 04: Deployment of Simulated Telecommunications Components
