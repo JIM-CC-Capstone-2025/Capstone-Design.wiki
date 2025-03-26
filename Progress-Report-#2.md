@@ -33,3 +33,5 @@ All VMS have had the default password changed, and each group member has an admi
 - Created containers for Elasticsearch, however, Elasticsearch will not run
 - Currently searching for answers for fixing, "Elasticsearch died while starting up, with exit code 78"
 - Only option currently exploring is something to do with lack of memory on vm for Elasticsearch to use
+
+## JIM Telecommunications Design
