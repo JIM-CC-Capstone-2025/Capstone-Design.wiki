@@ -42,7 +42,7 @@ We have also begun work on designing and development of our webpage. A prelimina
 
 ![image](https://github.com/user-attachments/assets/747e21f5-1c11-467a-a3c8-99fd7b816c8a)
 
-### Homepage Draft 01
+### Homepage - Draft 01
 
 ![image (4)](https://github.com/user-attachments/assets/9e6cc69a-1a7e-4fed-b4ff-af61227364cd)
 
