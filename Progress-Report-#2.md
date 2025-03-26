@@ -1,5 +1,5 @@
 # Overview
-This week we mainly worked on getting some of our initial infrastructure set up within vCenter. This involved the development of Google sheets for tracking our IPs as well as our usernames and passwords, and configuring networking on our various VMs and our firewall. We also began preliminary work on our ELK stack and our web server.
+This week, we mainly worked on getting some of our initial infrastructure set up within vCenter. This involved the development of Google sheets for tracking our IPs as well as our usernames and passwords, and configuring networking on our various VMs and our firewall. We also began preliminary work on our ELK stack and our web server.
 
 # Phase 03: Infrastructure Setup
 
@@ -20,16 +20,16 @@ These are all have the following network configurations:
 | jump-jim | LAN           | 192.168.1.4                                                    |                 |                         [1](https://github.com/JIM-CC-Capstone-2025/Capstone-Design/tree/main/jump01-jim) |
 | web-jim  | DMZ           | 192.168.2.100                                                  | NGINX           |                         [1](https://github.com/JIM-CC-Capstone-2025/Capstone-Design/tree/main/web-jim) |
 
-# Users
+## Users
 
 All VMS have had the default password changed, and each group member has an administrative user with an individual password. All of this information has been documented within a Google Sheet as well. 
 
-# ELK Stack
+## ELK Stack
 
 **Intro into ELK Stack**
 
 - Installed Docker and Docker Compose to use containers to set up ELK Stack
 - Currently have Elasticsearch installed
-- Created containers for Elasticsearch, however Elasticsearch will not run
+- Created containers for Elasticsearch, however, Elasticsearch will not run
 - Currently searching for answers for fixing, "Elasticsearch died while starting up, with exit code 78"
 - Only option currently exploring is something to do with lack of memory on vm for Elasticsearch to use
