@@ -35,3 +35,14 @@ All VMS have had the default password changed, and each group member has an admi
 - Only option currently exploring is something to do with lack of memory on vm for Elasticsearch to use
 
 ## JIM Telecommunications Design
+
+We have also begun work on designing and development of our webpage. A preliminary webpage with a couple different pages was put together, and hosted on our web server via NGINX. Additionally, a draft of what an end product was created.
+
+### Placeholder Webpage
+
+![image](https://github.com/user-attachments/assets/747e21f5-1c11-467a-a3c8-99fd7b816c8a)
+
+### Homepage Draft 01
+
+![image (4)](https://github.com/user-attachments/assets/9e6cc69a-1a7e-4fed-b4ff-af61227364cd)
+
