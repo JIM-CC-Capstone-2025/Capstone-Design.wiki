@@ -36,9 +36,9 @@ All VMS have had the default password changed, and each group member has an admi
 
 ## JIM Telecommunications Design
 
-We have also begun work on designing and development of our webpage. A preliminary webpage with a couple different pages was put together, and hosted on our web server via NGINX. Additionally, a draft of what an end product was created.
+We have also begun work on designing and developing our webpage. A preliminary placeholder webpage with several different pages was compiled and hosted on our web server via NGINX. Additionally, a draft of what an end product was created.
 
-### Placeholder Webpage
+### Placeholder Homepade
 
 ![image](https://github.com/user-attachments/assets/747e21f5-1c11-467a-a3c8-99fd7b816c8a)
 
