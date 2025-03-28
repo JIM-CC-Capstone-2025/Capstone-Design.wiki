@@ -38,7 +38,7 @@ All VMS have had the default password changed, and each group member has an admi
 
 We have also begun work on designing and developing our webpage. A preliminary placeholder webpage with several different pages was compiled and hosted on our web server via NGINX. Additionally, a draft of what an end product was created via graphic editing tools. These drafts will then be recreated using HTML, CSS, and Javascript once the design has been finalized.
 
-### Placeholder Homepade
+### Placeholder Homepage
 
 ![image](https://github.com/user-attachments/assets/747e21f5-1c11-467a-a3c8-99fd7b816c8a)
 
