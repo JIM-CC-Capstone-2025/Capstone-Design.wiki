@@ -1,7 +1,7 @@
 # Overview
 This week, we mainly worked on getting some of our initial infrastructure set up within vCenter. This involved the development of Google sheets for tracking our IPs as well as our usernames and passwords, and configuring networking on our various VMs and our firewall. We also began preliminary work on our ELK stack and our web server.
 
-# Phase 03: Infrastructure Setup
+# Phase 03/04: Infrastructure Setup
 
 Instead of using AWS for our testing phase, we have decided to use the cyber.local vCenter instance. This removes the requirement of setting up security groups and provisioning EC2 instances for now. Instead, we have created the following VMs in vCenter:
 
