@@ -26,6 +26,8 @@ This week, we finished coding our second draft of our webpage. This was pushed t
 
 ### Telecommunication Services research
 
+We also did research into various telecommunication services so that we can begin to expand on our infrastructure to create something that might attract attackers.
+
 #### Voice over IP (VoIP) Services
 
 Overview: VoIP enables voice communication over the internet, a staple service for modern telecom companies. There are two ways we could approach this, actually incorporating VoIP services or mimicking a VoIP service, which, from my understanding, could be more complicated to mimic than the actual deployment. 
