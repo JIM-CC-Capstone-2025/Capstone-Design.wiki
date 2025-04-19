@@ -1,7 +1,7 @@
-## Overview
+# Overview
 Our project aims to use a controlled honeypot design to investigate various patterns and information about attackers, as well as to validate the efficacy of a telecommunications honeypot infrastructure deployed in AWS. Initially, a baseline environment is established that mimics key components of a real telecom network.
 
-#### Phase 01: Requirements Gathering & Planning
+## Phase 01: Requirements Gathering & Planning
 This part of the project involves the planning, research, and outlining that will set us up for our project moving forward. This involves looking into various tools, coming up with a preliminary design of our architecture, and finding the resources needed to host our honeypot.
 
 * Define Objectives
@@ -11,7 +11,7 @@ This part of the project involves the planning, research, and outlining that wil
     * Determine what various software we might use (e.g., Honeyd for network simulation, Cowrie for SSH honeypot, nginx for webserver).
     * Prepare additional tools for generating fake user data (custom Python scripts) and for monitoring (ELK stack).
 
-#### Phase 02: Architectural Design
+## Phase 02: Architectural Design
 In this phase, we take some of our preliminary research and planning and begin to formulate a better model of what our network will look like.
 * Network Layout
     * Planning and designing our AWS network.
@@ -20,7 +20,7 @@ In this phase, we take some of our preliminary research and planning and begin t
     * Choosing appropriate instance types and resources.
     * Planning various role separation and honeypot vulnerabilities.
 
-#### Phase 03: AWS Infrastructure Setup
+## Phase 03: AWS Infrastructure Setup
 Here is when we set up our AWS infrastructure, taking our previously created netplan, and deploying the various instances and services necessary to host our environment. This part also involves the creation of proper security groups, and configuration of various network components as well as an Amazon Virtual Private Cloud to mimic a more typical network setup.
 
 **We will not yet allow external traffic on the network during this phase.**
@@ -35,7 +35,7 @@ Here is when we set up our AWS infrastructure, taking our previously created net
 * Create the VPC and Subnets
     * Set up a VPC with relevant subnets and internet gateway.
 
-#### Phase 04: Deployment of Simulated Telecommunications Components
+## Phase 04: Deployment of Simulated Telecommunications Components
 With our underlying components set up, we were then able to move on to the deployment and configuration of our honeypot components.
 * Web Server Deployment
     * Install & configure Nginx.
@@ -47,38 +47,38 @@ With our underlying components set up, we were then able to move on to the deplo
 * Other telecommunication components
     * Set up other components to mimic a telecommunications company and create a more believable honeypot.
 
-#### Phase 05: Data Generation and Logging
+## Phase 05: Data Generation and Logging
 * Run data generation scripts for our database(s).
 * Set up logging
     * Logs for Nginx, ssh logs, system logs, etc. for applicable systems.
     * Test logging to ensure it works.
 
-#### Phase 06: Monitoring and Logging
+## Phase 06: Monitoring and Logging
 In this phase we will focus on setting up alerts for certain events and testing our systems.
 * Setting up Alerts 
      * Setting alerts for important events based on collected logs.
 * Backing Up Logs
      * Set up a backup/export schedule for our log data.
 
-#### Phase 07: Allowing External Connections
+## Phase 07: Allowing External Connections
 In this phase we will allow external connections into our network and collect data.
 * Allow network connections to our DMZ.
 * Wait for attacks/events to occur.
 
-#### Phase 08: Testing and Tuning
+## Phase 08: Testing and Tuning
 If no attacks occur within a reasonable amount of time, we will simulate attacks on our own network. If attacks do occur frequently, we might patch vulnerabilities to see how attacks might try to get back in.
 * Attack Testing
     * Simulate attacks, either through us or someone else, to test our defenses and verify our system is working
 * Adjustments
     * Adjust our system, whether it be something isn't working correctly, or we forgot to fix an exploit.
 
-#### Phase 09: Data Analysis 
+## Phase 09: Data Analysis 
 This is where the bread and butter of our research will happen. We will use what is collected through logs and other software and examine how our system was breached(or attacked) what data was stolen, and how did our system fail.
 * Data Analysis
     * Analyze information such as, how the attacker got in, where they targeted, what data was compromised
     * Examine the source of the attack, such as where the attacker came from, what was their purpose, did they use any exploits specific to certain groups
     * Did they leave anything behind, did they take anything, did they encrypt anything, etc
 
-#### Phase 10: Documentation and Reporting
+## Phase 10: Documentation and Reporting
 * Maintain Documentation
 * Final Report/Reflection
