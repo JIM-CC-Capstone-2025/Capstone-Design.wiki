@@ -57,6 +57,9 @@ With our underlying components set up, we were then able to move on to the deplo
     * Install and configure databases and access accounts.
 * ELK Stack Deployment
     * Set up ELK stack and finalize logging goals.
+    * Potential Docker Compose Install
+    * Set Up Elasticsearch and Kibana
+    * Potential use of Logstash, potentially skipping if favor of using beats to get logs
 * Other telecommunication components
     * Set up other components to mimic a telecommunications company and create a more believable honeypot.
 
