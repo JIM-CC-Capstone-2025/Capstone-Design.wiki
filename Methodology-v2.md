@@ -35,6 +35,19 @@ Here is when we set up our AWS infrastructure, taking our previously created net
 * Create the VPC and Subnets
     * Set up a VPC with relevant subnets and internet gateway.
 
+### VMs & Network Info
+
+These are all have the following network configurations:  
+| VM Name  | Network       | IP Address                                                     | Services Hosted | GitHub Configuration link |
+|----------|---------------|----------------------------------------------------------------|-----------------|---------------------------|
+| fw-jim   | WAN, DMZ, LAN | WAN: 10.0.17.200/24<br>LAN: 192.168.1.1/24<br>DMZ: 192.168.2.1/24 |                 |                         [1](https://github.com/JIM-CC-Capstone-2025/Capstone-Design/tree/main/fw-jim) |
+| db-jim   | LAN           | 192.168.1.2                                                    | MySQL           |                         [1](https://github.com/JIM-CC-Capstone-2025/Capstone-Design/tree/main/db-jim) |
+| soc-jim  | LAN           | 192.168.1.3                                                    |                 |                         [1](https://github.com/JIM-CC-Capstone-2025/Capstone-Design/tree/main/soc-jim) |
+| jump-jim | LAN           | 192.168.1.4                                                    |                 |                         [1](https://github.com/JIM-CC-Capstone-2025/Capstone-Design/tree/main/jump01-jim) |
+| web-jim  | DMZ           | 192.168.2.100                                                  | NGINX           |                         [1](https://github.com/JIM-CC-Capstone-2025/Capstone-Design/tree/main/web-jim) |
+
+All VMS have had the default password changed, and each group member has an administrative user with an individual password. All of this information has been documented within a Google Sheet as well. 
+
 ## Phase 04: Deployment of Simulated Telecommunications Components
 With our underlying components set up, we were then able to move on to the deployment and configuration of our honeypot components.
 * Web Server Deployment
@@ -46,6 +59,15 @@ With our underlying components set up, we were then able to move on to the deplo
     * Set up ELK stack and finalize logging goals.
 * Other telecommunication components
     * Set up other components to mimic a telecommunications company and create a more believable honeypot.
+
+### Web Server Deployment
+The Nginx configuration can be found [here] and the telecom webpage files can be found [here.]
+
+### Database Server Deployment
+The mysqld scripts can be found [here.]
+
+Our database setup is as follows:
+(make image later)
 
 ## Phase 05: Data Generation and Logging
 * Run data generation scripts for our database(s).
