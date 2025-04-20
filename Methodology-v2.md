@@ -114,7 +114,7 @@ In this phase, we will allow external connections into our network and collect d
 
 ## Phase 08: Testing and Tuning
 If no attacks occur within a reasonable amount of time, we will simulate attacks on our own network. If attacks do occur frequently, we might have to patch vulnerabilities to see how attackers might try to get back in.
-* Attack Testing
+* Attack Testing:
     * Use tools like Metasploit, nmap, and Nikto from either an external machine or a test AWS instance to simulate reconnaissance, scanning, exploitation, and post-exploitation behavior.
         * For example, run nmap -sV -p- 192.168.2.100 to simulate an external attacker scanning the DMZ web server.
         * Use Metasploit to attempt brute-force attacks on SSH/Telnet services or known CVEs relevant to the services we are mimicking.
@@ -122,8 +122,17 @@ If no attacks occur within a reasonable amount of time, we will simulate attacks
     * Conduct lateral movement simulations by pivoting from the DMZ to the internal LAN, attempting to breach db-jim or soc-jim.
 
 
-* Adjustments
-    * Adjust our system, whether it be something isn't working correctly, or we forgot to fix an exploit.
+* Adjustments:
+    * Fix Missing or Broken Logging:
+        * If log files aren’t populating or aren’t being sent to the SOC server, investigate issues like:
+             * Filebeat misconfiguration (filebeat.yml inputs, Elasticsearch output paths if we take this path).
+             * Log file permission issues.
+             * Incorrect timezone/date settings causing logs to appear “out of sync.”
+        * Update configurations and redeploy agents if necessary.
+    * Patch or Modify Vulnerabilities
+    * Adjust Firewall or Security Groups
+    * Tune Fake Data and Environment Believability
+    * Improve System Performance
 
 ## Phase 09: Data Analysis 
 This is where the bread and butter of our research will happen. We will use what is collected through logs and other software and examine how our system was breached(or attacked) what data was stolen, and how did our system fail.
