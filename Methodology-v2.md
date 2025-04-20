@@ -114,15 +114,14 @@ In this phase, we will allow external connections into our network and collect d
 
 ## Phase 08: Testing and Tuning
 If no attacks occur within a reasonable amount of time, we will simulate attacks on our own network. If attacks do occur frequently, we might have to patch vulnerabilities to see how attackers might try to get back in.
-* Attack Testing:
+* ### Attack Testing:
     * Use tools like Metasploit, nmap, and Nikto from either an external machine or a test AWS instance to simulate reconnaissance, scanning, exploitation, and post-exploitation behavior.
         * For example, run nmap -sV -p- 192.168.2.100 to simulate an external attacker scanning the DMZ web server.
         * Use Metasploit to attempt brute-force attacks on SSH/Telnet services or known CVEs relevant to the services we are mimicking.
     * Attempt common exploits on known services (e.g., SQL injection on the web login page, directory traversal via HTTP).
     * Conduct lateral movement simulations by pivoting from the DMZ to the internal LAN, attempting to breach db-jim or soc-jim.
 
-
-* Adjustments:
+* ### Adjustments:
     * Fix Missing or Broken Logging:
         * If log files aren’t populating or aren’t being sent to the SOC server, investigate issues like:
              * Filebeat misconfiguration (filebeat.yml inputs, Elasticsearch output paths if we take this path).
@@ -130,9 +129,21 @@ If no attacks occur within a reasonable amount of time, we will simulate attacks
              * Incorrect timezone/date settings causing logs to appear “out of sync.”
         * Update configurations and redeploy agents if necessary.
     * Patch or Modify Vulnerabilities
+        * If attackers exploit a vulnerability too easily, patch it to see if they change their approach:
+            * Example: Update an old vulnerable version of MySQL and observe if attackers attempt privilege escalation via other methods.
+        * Alternatively, introduce new vulnerabilities to diversify attack vectors and study behavior changes.
+            * Example: Add an outdated PHPMyAdmin install or leave a misconfigured cronjob vulnerable to injection.
     * Adjust Firewall or Security Groups
+        * Depending on our findings, we might need to adjust our EC2 security groups as well as our firewall configuration in order to open/close certain vulnerabilities as we see necessary.   
     * Tune Fake Data and Environment Believability
+        * Review how “real” our environment feels from an attacker’s perspective.
+        * Some things to consider:
+            * Is the fake telecom website detailed and interactive enough?
+            * Do the database tables have believable fake user records, billing data, etc.?
+            * Update front-end content, back-end schemas, and login behaviors to improve realism.
+            * What has our overall feedback looked like?
     * Improve System Performance
+        * If we face issues of performance, we might need to adjust our EC2 instance specifications within AWS to better support our environment.
 
 ## Phase 09: Data Analysis 
 This is where the bread and butter of our research will happen. We will use what is collected through logs and other software and examine how our system was breached(or attacked) what data was stolen, and how did our system fail.
