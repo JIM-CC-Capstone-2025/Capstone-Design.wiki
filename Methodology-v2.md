@@ -136,6 +136,9 @@ If no attacks occur within a reasonable amount of time, we will simulate attacks
              * Log file permission issues.
              * Incorrect timezone/date settings causing logs to appear “out of sync.”
         * Update configurations and redeploy agents if necessary.
+    * Edit ELK Stack Alerts
+        * Add or modify new or existing alerts based on the IOC we are targeting
+        * Edit these alerts to target the data we need, or are missing in the original deployment
     * Patch or Modify Vulnerabilities
         * If attackers exploit a vulnerability too easily, patch it to see if they change their approach:
             * Example: Update an old vulnerable version of MySQL and observe if attackers attempt privilege escalation via other methods.
