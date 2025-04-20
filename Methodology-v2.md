@@ -79,16 +79,23 @@ Our database setup is as follows:
     * Test logging to ensure it works.
 
 ## Phase 06: Monitoring and Logging
-In this phase we will focus on setting up alerts for certain events and testing our systems.
+In this phase, we will focus on setting up alerts for certain events and testing our systems.
 * Setting up Alerts 
      * Setting alerts for important events based on collected logs.
 * Backing Up Logs
      * Set up a backup/export schedule for our log data.
 
 ## Phase 07: Allowing External Connections
-In this phase we will allow external connections into our network and collect data.
+In this phase, we will allow external connections into our network and collect data.
 * Allow network connections to our DMZ.
-* Wait for attacks/events to occur.
+    * Adjust Firewall and security group rules to allow for various connections from IP addresses all over the internet, essentially opening the floodgates for potential attackers.
+        * Within AWS, navigate to "EC2", and then to "Security groups". Here, we will adjust our various security groups for our instances within AWS, creating rules to allow for SSH, HTTP/HTTPS, and any other potential protocols we might need to be accessed from outside IP addresses.
+        * Adjusting our fw-jim rules, allowing outside connections to see more of our critical infrastructure, essentially priming our honeypot with honey. 
+* After deploying our infrastructure, we will need to wait for attacks/events to occur. In order to promote this, there are several things we can do:
+    * Try to get our JIM telecom webpage out to larger communities to try to bait more attackers.
+    * Open our webpage to various Champlain cyber communities to try to get individuals to try to interact and attack our page. 
+    * Resort to other online communities, such as Reddit, Discord, or other cybersecurity communities, to produce a similar effect.
+    * If we still are not receiving the data we would like, we can do our own research into hacking our own environment, and do our own testing. 
 
 ## Phase 08: Testing and Tuning
 If no attacks occur within a reasonable amount of time, we will simulate attacks on our own network. If attacks do occur frequently, we might patch vulnerabilities to see how attackers might try to get back in.
