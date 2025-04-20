@@ -77,11 +77,20 @@ Our database setup is as follows:
 * Set up logging
     * Logs for Nginx, ssh logs, system logs, etc. for applicable systems.
     * Test logging to ensure it works.
+    * logging will be done through the use of elastic agents
+    * these will be created through the kibana interface
+    * we then deploy them on our other computers to send data to our elasticsearch instance which can be viewed in kibana
+    * the elastic agent will send logs to elasticsearch, and we can use kibana to view these logs
+    * we will be able to filter and search for logs using logstash
 
 ## Phase 06: Monitoring and Logging
 In this phase, we will focus on setting up alerts for certain events and testing our systems.
 * Setting up Alerts 
-     * Setting alerts for important events based on collected logs.
+     * Setting alerts for important events based on collected logs
+     * Alerts will be created through kibana using data stored in elasticsearch
+     * we can create certain thresholds where alerts will be triggered and we can have them send alerts through platforms like slack
+     * this includes things like cpu usage, disk usage etc
+     * ELK stacks can also be used to detect weird patterns through data in real-time or historical data
 * Backing Up Logs
      * Set up a backup/export schedule for our log data.
 * Testing/Verifying Logging
