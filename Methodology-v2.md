@@ -93,8 +93,8 @@ In this phase, we will allow external connections into our network and collect d
         * Adjusting our fw-jim rules, allowing outside connections to see more of our critical infrastructure, essentially priming our honeypot with honey. 
 * After deploying our infrastructure, we will need to wait for attacks/events to occur. In order to promote this, there are several things we can do:
     * Try to get our JIM telecom webpage out to larger communities to try to bait more attackers.
-    * Open our webpage to various Champlain cyber communities to try to get individuals to try to interact and attack our page. 
-    * Resort to other online communities, such as Reddit, Discord, or other cybersecurity communities, to produce a similar effect.
+    * Open our webpage to various Champlain cyber communities to try to get individuals to try to interact and attack our page. Additionally we could resort to other online communities, such as Reddit, Discord, or other cybersecurity communities, to produce a similar effect.
+        * We put together an [example post](https://github.com/JIM-CC-Capstone-2025/Capstone-Design/blob/main/Other-Resources/Community-Post.md) so that we can quickly get our project out there.
     * If we still are not receiving the data we would like, we can do our own research into hacking our own environment, and do our own testing. 
 
 ## Phase 08: Testing and Tuning
