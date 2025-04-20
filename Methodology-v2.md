@@ -84,6 +84,21 @@ In this phase, we will focus on setting up alerts for certain events and testing
      * Setting alerts for important events based on collected logs.
 * Backing Up Logs
      * Set up a backup/export schedule for our log data.
+* Testing/Verifying Logging
+    * Confirm that every attack step is captured in our logging system (e.g., Wazuh should show spikes, alerts, or logs corresponding to each test).
+    * Ensure that events are timestamped properly and show appropriate metadata (e.g., source IPs, request types, command histories).
+    * Some logs to verify:
+        * NGINX access and error logs show the HTTP attack patterns.
+        * SSH/Telnet logs capture connection attempts and command histories.
+        * File changes or privilege escalations on VMs are picked up by auditd, osquery, or file integrity monitoring systems.
+* Check Alert Triggers:
+    * Verify alerts are firing when expected, such as when:
+        * 10 failed login attempts occur within 1 minute.
+        * Unusual ports are accessed.
+        * Webshell behavior or reverse shell activity is detected.
+    * Adjust thresholds and alerting logic if alerts are too noisy or not sensitive enough.
+
+
 
 ## Phase 07: Allowing External Connections
 In this phase, we will allow external connections into our network and collect data.
@@ -98,9 +113,15 @@ In this phase, we will allow external connections into our network and collect d
     * If we still are not receiving the data we would like, we can do our own research into hacking our own environment, and do our own testing. 
 
 ## Phase 08: Testing and Tuning
-If no attacks occur within a reasonable amount of time, we will simulate attacks on our own network. If attacks do occur frequently, we might patch vulnerabilities to see how attackers might try to get back in.
+If no attacks occur within a reasonable amount of time, we will simulate attacks on our own network. If attacks do occur frequently, we might have to patch vulnerabilities to see how attackers might try to get back in.
 * Attack Testing
-    * Simulate attacks, either through us or someone else, to test our defenses and verify our system is working
+    * Use tools like Metasploit, nmap, and Nikto from either an external machine or a test AWS instance to simulate reconnaissance, scanning, exploitation, and post-exploitation behavior.
+        * For example, run nmap -sV -p- 192.168.2.100 to simulate an external attacker scanning the DMZ web server.
+        * Use Metasploit to attempt brute-force attacks on SSH/Telnet services or known CVEs relevant to the services we are mimicking.
+    * Attempt common exploits on known services (e.g., SQL injection on the web login page, directory traversal via HTTP).
+    * Conduct lateral movement simulations by pivoting from the DMZ to the internal LAN, attempting to breach db-jim or soc-jim.
+
+
 * Adjustments
     * Adjust our system, whether it be something isn't working correctly, or we forgot to fix an exploit.
 
