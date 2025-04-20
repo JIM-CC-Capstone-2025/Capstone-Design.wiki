@@ -91,7 +91,7 @@ In this phase we will allow external connections into our network and collect da
 * Wait for attacks/events to occur.
 
 ## Phase 08: Testing and Tuning
-If no attacks occur within a reasonable amount of time, we will simulate attacks on our own network. If attacks do occur frequently, we might patch vulnerabilities to see how attacks might try to get back in.
+If no attacks occur within a reasonable amount of time, we will simulate attacks on our own network. If attacks do occur frequently, we might patch vulnerabilities to see how attackers might try to get back in.
 * Attack Testing
     * Simulate attacks, either through us or someone else, to test our defenses and verify our system is working
 * Adjustments
