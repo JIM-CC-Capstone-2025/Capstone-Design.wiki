@@ -80,7 +80,6 @@ Our database setup is as follows:
     * logging will be done through the use of elastic agents
     * these will be created through the kibana interface
     * we then deploy them on our other computers to send data to our elasticsearch instance which can be viewed in kibana
-    * the elastic agent will send logs to elasticsearch, and we can use kibana to view these logs
     * we will be able to filter and search for logs using logstash
 
 ## Phase 06: Monitoring and Logging
