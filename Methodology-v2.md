@@ -166,3 +166,10 @@ This is where the bread and butter of our research will happen. We will use what
 ## Phase 10: Documentation and Reporting
 * Maintain Documentation
 * Final Report/Reflection
+  * Report on our findings such as who attacked our systems
+  * What did they target
+  * What security measure or system failed
+  * What we missed in terms of security
+  * What alerts worked and what ones did we miss
+  * what exploit(if any) was used
+  * what information was targeted/stolen
