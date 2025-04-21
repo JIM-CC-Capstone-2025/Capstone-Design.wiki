@@ -20,6 +20,10 @@ In this phase, we take some of our preliminary research and planning and begin t
     * Choosing appropriate instance types and resources.
     * Planning various role separation and honeypot vulnerabilities.
 
+### Network Layout
+
+![image](https://github.com/user-attachments/assets/bc65ebb6-d90f-4f9b-814f-bddf2179ab78)
+
 ## Phase 03: AWS Infrastructure Setup
 Here is when we set up our AWS infrastructure, taking our previously created netplan, and deploying the various instances and services necessary to host our environment. This part also involves the creation of proper security groups, and configuration of various network components as well as an Amazon Virtual Private Cloud to mimic a more typical network setup.
 
